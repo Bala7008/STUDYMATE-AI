@@ -261,6 +261,40 @@ pytest tests\test_api.py -v
 
 ---
 
-## 13. Results & Conclusion
+## 13. Screenshots
 
-StudyMate AI delivers a complete, modular, and secure AI tutoring platform tailored to college examinations. With multi-provider flexibility, transparent Demo Mode fallback, page-referenced RAG study tools, exam-length note templates, interactive quizzes, 3D flashcards, automated study scheduling, and visual analytics, students gain an integrated workflow to **Study Smarter. Learn Faster.**
+*Screenshots are not yet added to this repository.* Once you capture screenshots from your running instance (`http://localhost:5173` or `http://127.0.0.1:5174`), save them under `docs/screenshots/` and link them here:
+
+- Login & Registration Page — *(placeholder)*
+- Student Dashboard & Weekly Activity Chart — *(placeholder)*
+- AI Chat Tutor (General AI & Document-Grounded RAG badges) — *(placeholder)*
+- PDF & Notes Analyzer with Page Citations — *(placeholder)*
+- Quiz Generator & Score Summary — *(placeholder)*
+- 3D Flashcards & Revision Progress — *(placeholder)*
+- Study Planner & Auto Revision Schedule — *(placeholder)*
+- Performance Analytics & Settings — *(placeholder)*
+
+---
+
+## 14. Future Enhancements
+
+- **OCR Support:** Integrate Tesseract or cloud OCR for scanned/image-only PDF uploads.
+- **Persistent Vector Database:** Optional pgvector, ChromaDB, or FAISS backend for large multi-document libraries.
+- **Rich Export Formats:** Direct PDF/DOCX export for generated exam notes and study schedules.
+- **Collaborative Study Rooms:** Shared decks, quizzes, and study groups among classmates.
+- **Notifications & Reminders:** Email or web push reminders for upcoming deadlines and scheduled revision sessions.
+- **Code Splitting & Recharts v3 Upgrade:** Reduce frontend bundle size via dynamic route imports and migrate from Recharts v2 to v3.
+
+---
+
+## 15. Author Information
+
+- **Repository Owner:** `Bala7008`
+- **GitHub Repository:** https://github.com/Bala7008/STUDYMATE-AI
+- **Project:** StudyMate AI — *Study Smarter. Learn Faster.*
+
+---
+
+## 16. Results & Conclusion
+
+StudyMate AI delivers a modular, full-stack AI tutoring platform tailored to college examinations. Automated end-to-end backend verification (`pytest tests/test_api.py -v`) passed for authentication, provider key-missing honesty, AI chat history, PDF upload/validation, page-referenced RAG Q&A, notes generation (including 16-mark format), quiz grading, flashcard spaced revision, study planning, and weekly analytics. The React + Tailwind CSS frontend builds cleanly via Vite (`npm run build`), giving students an integrated workspace to **Study Smarter. Learn Faster.**
