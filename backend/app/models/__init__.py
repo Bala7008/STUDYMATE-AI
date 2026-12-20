@@ -1,0 +1,33 @@
+from app.models.entities import (
+    User,
+    Subject,
+    UploadedDocument,
+    DocumentChunk,
+    Conversation,
+    Message,
+    GeneratedNote,
+    Quiz,
+    QuizQuestion,
+    QuizAttempt,
+    Flashcard,
+    StudyPlan,
+    StudySession,
+    UserProgress,
+)
+
+__all__ = [
+    "User",
+    "Subject",
+    "UploadedDocument",
+    "DocumentChunk",
+    "Conversation",
+    "Message",
+    "GeneratedNote",
+    "Quiz",
+    "QuizQuestion",
+    "QuizAttempt",
+    "Flashcard",
+    "StudyPlan",
+    "StudySession",
+    "UserProgress",
+]
